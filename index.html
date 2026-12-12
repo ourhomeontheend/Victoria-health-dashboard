@@ -582,6 +582,7 @@
       <button class="sess-btn" onclick="selSess('thu')">Thursday</button>
       <button class="sess-btn" onclick="selSess('sat')">Saturday</button>
       <button class="sess-btn" onclick="selSess('sun')">Sunday</button>
+      <button class="sess-btn" onclick="selSess('sunx')">Sunday express</button>
     </div>
     <div style="margin-bottom:12px">
       <div class="section-label" style="margin-bottom:6px">How much time do you have?</div>
@@ -837,6 +838,23 @@ const SESSIONS = {
       { name: 'Leg extension',         sets: '3', repsTarget: '10–12',       tier: 2 },
       { name: 'Single leg cable RDL',  sets: '2', repsTarget: '10–12 each',  tier: 2, nextTarget: 'Constant tension finisher — unilateral, addresses imbalances' },
       { name: 'Hyperextensions',       sets: '2', repsTarget: '15',          tier: 3, noWeight: true, nextTarget: 'Final exercise — lower back flush after everything else. Bodyweight only.' }
+    ]
+  }
+  ,
+  sunx: {
+    name: 'Sunday express — one-session lower body, max glute',
+    info: 'Use when lower body is once a week. Thursday heavy hip thrust + Sunday hack squat and RDLs in one session, filler cut. Rest 2–3 min on Tier 1 lifts. Eat before. Speed = glute essentials, Standard adds single-leg work, kickbacks and curl, Full adds abduction. About 75–85 min on Full.',
+    lifts: [
+      { name: 'Hyperextensions',       sets: '2', repsTarget: '15',          tier: 1, noWeight: true, nextTarget: 'Warm-up and glute activation — bodyweight, squeeze at top' },
+      { name: 'Hip thrust',            sets: '5', repsTarget: '6–10',        tier: 1, nextTarget: 'Sets 1–4 heavy at 85–90kg+, full squeeze at top. Set 5 is the drop set: 12–15 reps at about 65% load.' },
+      { name: 'Hack squat',            sets: '3', repsTarget: '6–8',         tier: 1, nextTarget: 'Feet high and wide for more glute. Control the descent, drive through heels.' },
+      { name: 'DB RDL (bilateral)',    sets: '3', repsTarget: '8–10',        tier: 1, nextTarget: 'Push hips back, feel hamstrings and glutes stretch before reversing. Soft knee bend.' },
+      { name: 'B-stance DB RDL',       sets: '2', repsTarget: '10–12 each',  tier: 1, nextTarget: '70/30 weight split on front leg — you should feel this more after the bilateral sets.' },
+      { name: 'Bulgarian split squat', sets: '2', repsTarget: '8 each',      tier: 2, nextTarget: 'Torso slightly forward, long stride to bias glute. Swap for single leg press if needed.' },
+      { name: 'Single leg press',      sets: '2', repsTarget: '10–12 each',  tier: 2, nextTarget: 'BSS alternative — high foot on 45° machine, drive through heel. Use INSTEAD of BSS, not in addition.' },
+      { name: 'Cable kickbacks',       sets: '3', repsTarget: '12–15 each',  tier: 2, nextTarget: 'Slow, squeeze at the top, no lower back swing.' },
+      { name: 'Seated leg curl',       sets: '2', repsTarget: '10–12',       tier: 2 },
+      { name: 'Hip abduction',         sets: '3', repsTarget: '15–20',       tier: 3, nextTarget: 'Finisher — lean slightly forward to hit glute medius.' }
     ]
   }
 };
